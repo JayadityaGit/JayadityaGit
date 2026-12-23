@@ -20,7 +20,7 @@
 #### 🛠️ Contributions
 <sub>Hover on PR links to get more info about the changes.</sub>
 
-| Category | Pull Requests |
+| Category | Pull Requests (Merged) |
 |:--|:--|
 | 🚀 Features | [#13016](https://github.com/google-gemini/gemini-cli/pull/13016) · [#11846](https://github.com/google-gemini/gemini-cli/pull/11846) · [#10569](https://github.com/google-gemini/gemini-cli/pull/10569) · [#7641](https://github.com/google-gemini/gemini-cli/pull/7641) · [#7094](https://github.com/google-gemini/gemini-cli/pull/7094) · [#5838](https://github.com/google-gemini/gemini-cli/pull/5838) |
 | ♻️ Refactors | [#24801](https://github.com/google-gemini/gemini-cli/pull/24801) · [#22128](https://github.com/google-gemini/gemini-cli/pull/22128) · [#18634](https://github.com/google-gemini/gemini-cli/pull/18634) · [#14947](https://github.com/google-gemini/gemini-cli/pull/14947) · [#13740](https://github.com/google-gemini/gemini-cli/pull/13740) · [#12952](https://github.com/google-gemini/gemini-cli/pull/12952) · [#5666](https://github.com/google-gemini/gemini-cli/pull/5666) |
