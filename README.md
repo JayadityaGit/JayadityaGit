@@ -1,3 +1,71 @@
+## Late 2026
+
+<table>
+<tr>
+
+<td align="center" width="180">
+
+<a href="https://github.com/google/elephant-goldfish-model">
+  <img width="56" alt="Google" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Google_%22G%22_logo.svg/1280px-Google_%22G%22_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" />
+</a>
+
+<br>
+
+**Google**  
+Elephant-Goldfish Model  
+2 merged PRs
+
+</td>
+
+<td align="center" width="180">
+
+<a href="https://github.com/Vycari">
+  <img width="56" alt="Vycari AI" src="https://avatars.githubusercontent.com/u/287278059?s=200&v=4" />
+</a>
+
+<br>
+
+**Vycari**  
+Pepper CLI & Maintainerd  
+8 merged PRs
+
+</td>
+
+<td align="center" width="180">
+
+<a href="https://code.videolan.org/videolan/vlc-android/-/merge_requests/2462">
+  <img width="56" alt="VLC Android" src="https://upload.wikimedia.org/wikipedia/commons/0/0d/VLC_for_iOS_Icon.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" />
+</a>
+
+<br>
+
+**VLC Android**  
+Bug Fix Contribution  
+[!2462](https://code.videolan.org/videolan/vlc-android/-/merge_requests/2462)
+
+</td>
+
+</tr>
+</table>
+
+#### 🛠️ Contributions
+<sub>Hover on PR links to get more info about the changes.</sub>
+
+| Project | Category | Pull / Merge Requests (Merged) |
+|:--|:--|:--|
+| **Google EGM** | 🐛 Bug Fixes | [#249](https://github.com/google/elephant-goldfish-model/pull/249) |
+| **Google EGM** | 🤖 Agent Instructions | [#259](https://github.com/google/elephant-goldfish-model/pull/259) |
+| **Vycari** | 🚀 Features | [maintainerd#103](https://github.com/Vycari/maintainerd/pull/103) · [pepper-cli#80](https://github.com/Vycari/pepper-cli/pull/80) |
+| **Vycari** | 🐛 Bug Fixes | [pepper-cli#503](https://github.com/Vycari/pepper-cli/pull/503) · [pepper-cli#34](https://github.com/Vycari/pepper-cli/pull/34) · [pepper-cli#16](https://github.com/Vycari/pepper-cli/pull/16) |
+| **Vycari** | 📚 Docs | [pepper-cli#467](https://github.com/Vycari/pepper-cli/pull/467) · [pepper-cli#465](https://github.com/Vycari/pepper-cli/pull/465) · [pepper-cli#151](https://github.com/Vycari/pepper-cli/pull/151) |
+| **VLC Android** | 🐛 Bug Fixes | [!2462](https://code.videolan.org/videolan/vlc-android/-/merge_requests/2462) |
+
+<br>
+
+---
+
+## 2025 – Early 2026
+
 <table>
 <tr>
 <td width="90" valign="middle">
@@ -68,6 +136,8 @@ Documentation Update
 
 
 <br>
+
+---
 
 [![An image of @jayadityagit's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/jayadityagit)](https://holopin.io/@jayadityagit)
 
