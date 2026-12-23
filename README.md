@@ -40,7 +40,7 @@ Pepper CLI & Maintainerd
 <br>
 
 **VLC Android**  
-Bug Fix Contribution  
+UI Fix Contribution  
 [!2462](https://code.videolan.org/videolan/vlc-android/-/merge_requests/2462)
 
 </td>
